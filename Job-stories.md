@@ -1,14 +1,14 @@
 ## job story 1
-**Wanneer ik** opzoek ben naar een filmdate **wil ik** iemand kunnen vinden die van de zelfde films houdt **zodat** we iets hebben om over te praten.
+**When I** am looking for a movie date **I want** to be able to find someone who likes the same movies **so** that we have something to talk about.
 
 ## job story 2
-**Wanneer ik** niet alleen naar een film wil, **wil ik** een verzoek kunnen plaatsen voor een voorstelling die ik wil zien **zodat** er mensen op mij kunnen reageren
+**When I** don't want to go to a movie alone, **I want** to be able to request a show that I want to see **so** that people can respond to me.
 
 ## job story 3
-**Wanneer ik** iemand online tegenkom die van de zelfde film houdt, **wil ik** hem/haar laten weten dat ik dat leuk vindt **zodat** we met elkaar in contact kunnen komen.
+**When I** meet someone online who likes the same movie, **I want** to let him / her know that I like it **so** we can get in touch with each other.
 
 ## job story 4
-**Wanneer ik** zoek naar een leuke filmdate **wil ik** dat ik iemand kan vinden bij mij in de buurt **zodat** we makkelijk kunnen afspreken.
+**When I** look for a nice movie date, **I want** me to find someone in my area **so** we can easily meet.
 
 ## job story 5
-**Wanneer ik** mijn film voorkeuren heb opgegeven **wil ik** mensen te zien krijgen met de zelfde voorkeuren **zodat** we een goede film match zijn.
+**When I** have given up my film preferences, **I want** to see people with the same preferences **so** that we are a good film match.
