@@ -1,0 +1,2 @@
+![competative analyse lexa](https://user-images.githubusercontent.com/45428822/58419825-ed351800-808b-11e9-9887-2f1144d44142.png)
+![competative analyse tinder](https://user-images.githubusercontent.com/45428822/58419828-eefedb80-808b-11e9-898b-d6023ad2d683.png)
