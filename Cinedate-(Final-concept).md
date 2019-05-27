@@ -1,10 +1,10 @@
-##New Concept
+## New Concept
 When I had thrown the old concept off, I started to try to come up with a concept that I would like to use myself. In addition, I wanted a concept that could evoke enough visual components to make my design more interesting. Here some sketches.
 
 ![Schermafbeelding 2019-05-24 om 14 01 50](https://user-images.githubusercontent.com/45428822/58380040-3f9f0780-7fac-11e9-8fde-12e07156ef4f.png)
 ![Schermafbeelding 2019-05-24 om 14 02 04](https://user-images.githubusercontent.com/45428822/58380043-46c61580-7fac-11e9-9c7a-da2ecb1de189.png)
 
-##Sketch
+## Sketch
 I was satisfied with the concept so I started working out the screens in Sketch. I paid attention to visual consistency during designing. I have saved all my color palettes in Sketch and determined my fonts. In a way, I made my style guide with this. See below a number of screens that I have worked out.
 
 ![Date proposal 1](https://user-images.githubusercontent.com/45428822/58380061-7ffe8580-7fac-11e9-894b-a08bb859001f.png)
