@@ -11,3 +11,5 @@ I was satisfied with the concept so I started working out the screens in Sketch.
 ![Date proposal 3 1](https://user-images.githubusercontent.com/45428822/58380062-81c84900-7fac-11e9-9c45-003771a93a71.png)
 ![Date proposal overview](https://user-images.githubusercontent.com/45428822/58380064-82f97600-7fac-11e9-944d-fd00a6d265e7.png)
 ![landing page](https://user-images.githubusercontent.com/45428822/58380066-84c33980-7fac-11e9-923c-05bd6e857f58.png)
+![date overview](https://user-images.githubusercontent.com/45428822/58417882-7e08f500-8086-11e9-8376-0639f959efe5.png)
+![date overview copy](https://user-images.githubusercontent.com/45428822/58417885-7fd2b880-8086-11e9-9d44-23ff247a27e7.png)
